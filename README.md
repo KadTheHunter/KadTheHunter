@@ -34,3 +34,6 @@ I've primarily contributed to [Essence](https://gitlab.com/pixelsetdev/lewmc/Ess
 
 ### Previously
 I created and maintained [The Shulker Archives](https://kadthehunter.github.io/ShulkerArchives/) and its successor, the [NBT Library](https://github.com/KadTheHunter/NBT-Library), across a period of nearly four years, from the creation of The Shulker Archives in January 2023 until the permanent closure of the NBT Library in December 2026.
+
+### Metrics
+![Metrics SVG](/github-metrics.svg)
