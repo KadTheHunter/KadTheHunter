@@ -6,7 +6,7 @@
   <a href="https://discord.gg/gvY4rYTgMa"><img src="https://img.shields.io/badge/Discord-Flagship-000000?style=for-the-badge&logo=discord&logoColor=39FF14" alt="Discord"></a>
   <a href="https://modrinth.com/user/Kaddicus"><img src="https://img.shields.io/badge/Modrinth-Kaddicus-000000?style=for-the-badge&logo=modrinth&logoColor=39FF14" alt="Modrinth"></a>
   <a href="https://www.planetminecraft.com/member/kaddicus/"><img src="https://img.shields.io/badge/Planet_Minecraft-Kaddicus-000000?style=for-the-badge" alt="Planet Minecraft"></a>
-  <a href="https://namemc.com/profile/Kaddicus"><img src="https://img.shields.io/badge/NameMC-Kaddicus-000000?style=for-the-badge" alt="NameMC"></a>
+  <a href="https://namemc.com/profile/Kadalyst.2"><img src="https://img.shields.io/badge/NameMC-Kaddicus-000000?style=for-the-badge" alt="NameMC"></a>
   <a href="https://buymeacoffee.com/kaddicus"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-kaddicus-000000?style=for-the-badge&logo=buymeacoffee&logoColor=39FF14" alt="Buy Me a Coffee"></a>
 </p>
 
