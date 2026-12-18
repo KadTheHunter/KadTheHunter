@@ -22,7 +22,6 @@
 | | |
 |---|---|
 | [Accurate Block Placement: Reborn](https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn) | Makes block placement smarter by timing it for you. |
-| [NoJumpDelay: Enhanced](https://github.com/KadTheHunter/NoJumpDelay) | Removes the delay when jumping by spamming the jump input while spacebar is held.|
 | [QuickCoordsCopy: Enhanced](https://github.com/KadTheHunter/QuickCoordsCopy) | Easily copy your in-game coordinates to share with friends. Now with more variables!|
 | [Protego](https://github.com/KadTheHunter/Protego)                                                                     | Simple entity protection, sanitization and cleanup.                                                             |
 <sub>
