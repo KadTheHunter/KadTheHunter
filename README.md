@@ -10,29 +10,22 @@
   <a href="https://buymeacoffee.com/kaddicus"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-kaddicus-000000?style=for-the-badge&logo=buymeacoffee&logoColor=39FF14" alt="Buy Me a Coffee"></a>
 </p>
 
-### Projects
-|          | |
-|---|---|
-| [Sanctum](https://github.com/KadTheHunter/sanctum) | Worldbuilding project, composed of a Minecraft build and a lore wiki     |
-| [awesome-nbt](https://github.com/KadTheHunter/awesome-nbt) | awesome-list for Minecraft NBT and Component Data |
-| [Media Ratings](https://kadthehunter.github.io/Media-Ratings/) | Ratings and reviews of the media I consume |
-| [ScaleChecker](https://kadthehunter.github.io/ScaleChecker/) | Web tool for checking Scale values in /summon commands |
+I make client-side Fabric mods and server-side Paper plugins, curate the NBT
+tooling ecosystem, build worlds and the wikis that explain them, and write
+small web tools when a problem annoys me enough.
 
-### Mods & Plugins
-| | |
-|---|---|
-| [Accurate Block Placement: Reborn](https://github.com/KadTheHunter/AccurateBlockPlacement-Reborn) | Makes block placement smarter by timing it for you. |
-| [QuickCoordsCopy: Enhanced](https://github.com/KadTheHunter/QuickCoordsCopy) | Easily copy your in-game coordinates to share with friends. Now with more variables!|
-| [Protego](https://github.com/KadTheHunter/Protego)                                                                     | Simple entity protection, sanitization and cleanup.                                                             |
-<sub>
-Mods are client-side Fabric; Protego is a server-side Paper plugin. 
-</sub>
-
-### Contributions
-I've primarily contributed to [Essence](https://gitlab.com/pixelsetdev/lewmc/Essence), a modern replacement for EssentialsX, and [CreativeItemControl](https://github.com/Brokkonaut/Bukkit-CreativeItemControl), which limits and controls NBT data on multiplayer servers. I also made minor contributions to [sanscraft-BDE](https://github.com/SansCraft-Network/sanscraft-bde), a Paper plugin to spawn in models from block-display.com, and [JellyfinUpdatePoster](https://github.com/Iceshadow1404/JellyfinUpdatePoster), a Python script to automatically apply posters to a Jellyfin server. I've also acted as a guinea pig for [Item Editor](https://github.com/noramibu/Item-Editor), testing almost every major update starting with `26.1-b4`.
+### Where everything lives
+- **[Shouting into the Void](https://kadthehunter.github.io/)** - my website that lists every
+  project, past and present, plus my blog posts.
+- **[Kad's Flagship](https://discord.gg/gvY4rYTgMa)** - the Discord where all my
+  projects live socially.
+- **[Modrinth](https://modrinth.com/user/Kaddicus)** - where most mod and plugins are released to.
 
 ### Previously
-I created and maintained [The Shulker Archives](https://kadthehunter.github.io/ShulkerArchives/) and its successor, the [NBT Library](https://github.com/KadTheHunter/NBT-Library), across a period of nearly four years, from the creation of The Shulker Archives in January 2023 until the permanent closure of the NBT Library in December 2026.
+I created and maintained The Shulker Archives and its successor, the NBT Library,
+from January 2023 until the NBT Library's permanent closure in December 2026.
+
+<!-- keep your existing metrics/badges block here — it updates itself -->
 
 ### Metrics
 ![Metrics SVG](/github-metrics.svg)
